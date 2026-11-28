@@ -37,9 +37,9 @@
     "ws": "^8.23.0"
   },
   "devDependencies": {
-    "fast-check": "4.10.2",
+    "fast-check": "4.11.0",
     "jest": "^30.5.2",
-    "markdownlint-cli": "^0.50.0",
+    "markdownlint-cli": "^0.50.1",
     "prettier": "^3.10.1"
   },
   "overrides": {
