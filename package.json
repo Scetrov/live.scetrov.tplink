@@ -31,7 +31,7 @@
   "license": "MIT",
   "dependencies": {
     "@network-utils/arp-lookup": "^2.1.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "macaddr": "^0.1.1",
     "tplink-smarthome-api": "^5.0.0",
     "ws": "^8.23.1"
@@ -40,7 +40,7 @@
     "fast-check": "4.11.0",
     "jest": "^30.5.2",
     "markdownlint-cli": "^0.50.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "overrides": {
     "@istanbuljs/load-nyc-config": {
