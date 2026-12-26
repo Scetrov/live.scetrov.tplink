@@ -7,7 +7,7 @@
   "description": "Elgato Stream Deck plugin for controlling TP-Link Kasa and Tapo smart plugs",
   "main": "plugin.js",
   "scripts": {
-    "test": "jest --runInBand",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
     "lint:md": "markdownlint --config .markdownlint.json '**/*.md'"
   },
   "jest": {
@@ -31,13 +31,13 @@
   "license": "MIT",
   "dependencies": {
     "@network-utils/arp-lookup": "^2.1.0",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "macaddr": "^0.1.1",
     "tplink-smarthome-api": "^5.0.0",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
-    "fast-check": "4.11.0",
+    "fast-check": "5.0.1",
     "jest": "^30.5.2",
     "markdownlint-cli": "^0.50.1",
     "prettier": "^3.10.3"
